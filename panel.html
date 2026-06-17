@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="panel.css">
+</head>
+<body>
+    <div class="header">
+        <h2>🛡️ Nineteen Block Logger</h2>
+        <button id="btn-clear">Clear Logs</button>
+    </div>
+    <div class="table-container">
+        <table id="log-table">
+            <thead>
+                <tr>
+                    <th width="15%">Time</th>
+                    <th width="25%">Action</th>
+                    <th width="60%">Details</th>
+                </tr>
+            </thead>
+            <tbody id="log-body">
+                <!-- Populated by JS -->
+            </tbody>
+        </table>
+    </div>
+    <script src="panel.js"></script>
+</body>
+</html>
